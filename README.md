@@ -1,7 +1,7 @@
 ## Hi there, I am Oscar 👋
 
 # 💫 About Me:
-## 👋 About Me<br><br>I’m a software developer who enjoys turning ideas into working products — and occasionally turning “just one small fix” into a 3-hour debugging session. 😄<br><br>💻 Building with **React, Next.js, Python, and TypeScript**<br>🔧 Into **clean code, automation, CI/CD, and solving weird bugs**<br>🚀 Always learning, building, breaking, fixing, and shipping<br>☕ Powered by curiosity, persistence, and probably too much coffee.<br><br>> **Build it. Break it. Understand it. Make it better.**<br>
+## <br><br>I’m a software developer who enjoys turning ideas into working products — and occasionally turning “just one small fix” into a 3-hour debugging session. 😄<br><br>💻 Building with **React, Next.js, Python, and TypeScript**<br>🔧 Into **clean code, automation, CI/CD, and solving weird bugs**<br>🚀 Always learning, building, breaking, fixing, and shipping<br>☕ Powered by curiosity, persistence, and probably too much coffee.<br><br>> **Build it. Break it. Understand it. Make it better.**<br>
 
 
 ## 🌐 Socials:
